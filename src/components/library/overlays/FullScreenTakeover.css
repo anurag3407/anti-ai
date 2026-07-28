@@ -1,0 +1,77 @@
+.fst {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 18rem;
+  background: oklch(16% 0.01 260);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.fst__close {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: oklch(70% 0.005 80);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: color var(--dur-short) var(--ease-out);
+}
+
+.fst__close:hover {
+  color: oklch(92% 0.005 80);
+}
+
+.fst__content {
+  text-align: center;
+  max-width: 24rem;
+  padding: var(--space-lg);
+}
+
+.fst__eyebrow {
+  display: block;
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+
+.fst__title {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  font-family: var(--font-display);
+  color: oklch(92% 0.005 80);
+}
+
+.fst__desc {
+  margin: 0 0 var(--space-lg);
+  font-size: var(--text-sm);
+  color: oklch(70% 0.005 80);
+  line-height: 1.6;
+}
+
+.fst__cta {
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: oklch(16% 0.01 260);
+  background: oklch(92% 0.005 80);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: opacity var(--dur-short) var(--ease-out);
+}
+
+.fst__cta:hover {
+  opacity: 0.85;
+}

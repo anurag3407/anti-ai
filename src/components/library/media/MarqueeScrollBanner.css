@@ -1,0 +1,35 @@
+.msb {
+  overflow: hidden;
+  padding: var(--space-sm) 0;
+  border-top: 1px solid var(--color-rule);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.msb__track {
+  display: flex;
+  width: max-content;
+  animation: msb-scroll 12s linear infinite;
+}
+
+.msb__item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding-right: var(--space-md);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.msb__dot {
+  color: var(--color-accent);
+  font-size: 0.5em;
+}
+
+@keyframes msb-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

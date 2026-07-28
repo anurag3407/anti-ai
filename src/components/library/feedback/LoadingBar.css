@@ -1,0 +1,22 @@
+.ldb {
+  width: 100%;
+  max-width: 20rem;
+  height: 3px;
+  background: var(--color-rule);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.ldb__bar {
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: var(--color-accent);
+  border-radius: var(--radius-full);
+  animation: ldb-slide 1.2s var(--ease-out) infinite;
+}
+
+@keyframes ldb-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}

@@ -1,0 +1,32 @@
+.nle {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 32rem;
+  counter-reset: nle;
+}
+
+.nle__item {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.nle__item:last-child {
+  border-bottom: none;
+}
+
+.nle__num {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-accent);
+  min-width: 1.5rem;
+  padding-top: 2px;
+}
+
+.nle__text {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}

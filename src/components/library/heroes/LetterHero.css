@@ -1,0 +1,38 @@
+.lth {
+  display: flex;
+  justify-content: center;
+  min-height: 70vh;
+  padding: var(--space-3xl);
+}
+
+.lth__content {
+  max-width: 44rem;
+}
+
+.lth__greeting {
+  font-size: var(--text-sm);
+  color: var(--color-neutral);
+  margin-bottom: var(--space-xl);
+}
+
+.lth__headline {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+
+.lth__body {
+  margin-top: var(--space-xl);
+  font-size: var(--text-md);
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+.lth__signoff {
+  margin-top: var(--space-2xl);
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--color-neutral);
+}

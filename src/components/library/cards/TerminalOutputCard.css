@@ -1,0 +1,57 @@
+.toc {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid oklch(30% 0.01 260);
+}
+
+.toc__header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-sm) var(--space-md);
+  background: oklch(22% 0.01 260);
+}
+
+.toc__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.toc__dot--red { background: oklch(65% 0.2 25); }
+.toc__dot--yellow { background: oklch(75% 0.15 85); }
+.toc__dot--green { background: oklch(70% 0.15 145); }
+
+.toc__title {
+  margin-left: var(--space-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: oklch(50% 0.01 260);
+}
+
+.toc__body {
+  padding: var(--space-lg);
+  background: oklch(14% 0.01 260);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.8;
+}
+
+.toc__line {
+  margin: 0;
+  color: oklch(75% 0.02 260);
+}
+
+.toc__prompt {
+  color: oklch(65% 0.15 145);
+  margin-right: var(--space-sm);
+}
+
+.toc__line--dim {
+  color: oklch(50% 0.01 260);
+}
+
+.toc__line--success {
+  color: oklch(70% 0.15 145);
+  font-weight: 500;
+}

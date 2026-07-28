@@ -1,0 +1,40 @@
+.tss {
+  max-width: 40rem;
+  padding: var(--space-2xl);
+}
+
+.tss__title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-md);
+  border-bottom: 2px solid var(--color-ink);
+}
+
+.tss__list {
+  margin: 0;
+}
+
+.tss__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.tss__row:last-child {
+  border-bottom: none;
+}
+
+.tss__label {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+.tss__value {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-ink);
+  text-align: right;
+  margin: 0;
+}

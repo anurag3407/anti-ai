@@ -1,0 +1,65 @@
+/* Design System: Maximalist */
+/* Loud, layered, more-is-more. Duo-tone energy. */
+
+:root {
+  /* Color — warm mustard anchor, hue 85 */
+  --color-paper: oklch(96% 0.02 85);
+  --color-paper-2: oklch(92% 0.025 85);
+  --color-paper-3: oklch(88% 0.03 85);
+  --color-rule: oklch(30% 0.02 85);
+  --color-neutral: oklch(45% 0.015 85);
+  --color-muted: oklch(35% 0.015 85);
+  --color-ink: oklch(15% 0.02 60);
+  --color-accent: oklch(75% 0.18 85);
+  --color-accent-2: oklch(42% 0.16 25);
+  --color-accent-soft: oklch(75% 0.08 85);
+  --color-focus: oklch(60% 0.19 85);
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Type scale — larger, bolder */
+  --text-xs: 0.64rem;
+  --text-sm: 0.8rem;
+  --text-base: 1rem;
+  --text-md: 1.333rem;
+  --text-lg: 1.777rem;
+  --text-xl: 2.369rem;
+  --text-2xl: 3.157rem;
+  --text-3xl: 4.209rem;
+  --text-4xl: 5.61rem;
+  --text-display: clamp(3rem, 6vw + 1rem, 6rem);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 3.5rem;
+  --space-3xl: 5rem;
+  --space-4xl: 7rem;
+  --space-5xl: 10rem;
+
+  /* Borders */
+  --radius-sm: 0px;
+  --radius-md: 2px;
+  --radius-lg: 4px;
+  --rule-weight: 2px;
+  --rule-style: solid;
+
+  /* Shadows — hard offset */
+  --shadow-sm: 2px 2px 0 var(--color-ink);
+  --shadow-md: 4px 4px 0 var(--color-ink);
+  --shadow-lg: 6px 6px 0 var(--color-ink);
+
+  /* Motion */
+  --dur-short: 100ms;
+  --dur-medium: 200ms;
+  --dur-long: 350ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}

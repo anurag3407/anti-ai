@@ -1,0 +1,22 @@
+.thm__text {
+  max-width: 32rem;
+  font-size: var(--text-sm);
+  line-height: 1.7;
+}
+
+.thm__mark {
+  padding: 1px 4px;
+  border-radius: 2px;
+  background: oklch(80% 0.1 80 / 0.25);
+  color: inherit;
+}
+
+.thm__mark--warn {
+  background: oklch(75% 0.12 25 / 0.2);
+}
+
+.thm__mark--accent {
+  background: oklch(60% 0.1 80 / 0.15);
+  color: var(--color-accent);
+  font-weight: 500;
+}

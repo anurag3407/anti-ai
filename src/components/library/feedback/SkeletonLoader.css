@@ -1,0 +1,44 @@
+.skl {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: 24rem;
+}
+
+.skl__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.skl__circle {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: oklch(50% 0.01 80 / 0.08);
+  animation: skl-pulse 1.5s ease-in-out infinite;
+}
+
+.skl__lines {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.skl__line {
+  height: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: oklch(50% 0.01 80 / 0.08);
+  animation: skl-pulse 1.5s ease-in-out infinite;
+}
+
+.skl__line--full { width: 100%; }
+.skl__line--med { width: 75%; }
+.skl__line--short { width: 50%; }
+.skl__line--xs { width: 30%; }
+
+@keyframes skl-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

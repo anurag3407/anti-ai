@@ -1,0 +1,109 @@
+.prt {
+  padding: var(--space-3xl) var(--space-2xl);
+  text-align: center;
+}
+
+.prt__heading {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-bottom: var(--space-2xl);
+}
+
+.prt__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  max-width: 60rem;
+  margin-inline: auto;
+  text-align: left;
+}
+
+.prt__tier {
+  padding: var(--space-xl);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+}
+
+.prt__tier--featured {
+  border-color: var(--color-ink);
+  box-shadow: 0 8px 32px oklch(20% 0.02 80 / 0.08);
+}
+
+.prt__name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+}
+
+.prt__price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-xs);
+  margin-top: var(--space-md);
+}
+
+.prt__amount {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+}
+
+.prt__period {
+  font-size: var(--text-sm);
+  color: var(--color-neutral);
+}
+
+.prt__features {
+  list-style: none;
+  margin: var(--space-xl) 0;
+  padding: 0;
+  flex: 1;
+}
+
+.prt__features li {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--color-rule);
+}
+
+.prt__features li:last-child {
+  border-bottom: none;
+}
+
+.prt__cta {
+  display: block;
+  text-align: center;
+  padding: var(--space-sm) var(--space-lg);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: var(--color-ink);
+  transition: all var(--dur-short) var(--ease-out);
+}
+
+.prt__cta:hover {
+  border-color: var(--color-neutral);
+}
+
+.prt__cta--featured {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.prt__cta--featured:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 48rem) {
+  .prt__grid {
+    grid-template-columns: 1fr;
+  }
+}

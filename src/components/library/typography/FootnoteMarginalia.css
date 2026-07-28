@@ -1,0 +1,38 @@
+.ftn {
+  max-width: 36rem;
+}
+
+.ftn__text {
+  margin: 0 0 var(--space-md);
+  font-size: var(--text-sm);
+  line-height: 1.7;
+}
+
+.ftn__ref a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.ftn__ref a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ftn__margin {
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-rule);
+}
+
+.ftn__margin p {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--text-xs);
+  color: var(--color-neutral);
+  line-height: 1.5;
+}
+
+.ftn__margin sup {
+  color: var(--color-accent);
+  font-weight: 500;
+  margin-right: 4px;
+}

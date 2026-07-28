@@ -1,0 +1,30 @@
+.snk {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: oklch(22% 0.02 80);
+  color: oklch(92% 0.005 80);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.snk__msg {
+  font-size: var(--text-sm);
+}
+
+.snk__action {
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-accent);
+  cursor: pointer;
+}
+
+.snk__action:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

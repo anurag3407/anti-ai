@@ -1,0 +1,126 @@
+.fpn {
+  position: fixed;
+  top: var(--space-md);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  width: min(92%, 52rem);
+}
+
+.fpn__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  background: oklch(98% 0.005 80 / 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-full);
+}
+
+.fpn__wordmark {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.fpn__links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-inline: auto;
+}
+
+.fpn__link {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+  text-decoration: none;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  transition: color var(--dur-short) var(--ease-out),
+    background-color var(--dur-short) var(--ease-out);
+}
+
+.fpn__link:hover {
+  color: var(--color-ink);
+}
+
+.fpn__link--active {
+  color: var(--color-ink);
+  background: oklch(92% 0.01 80);
+}
+
+.fpn__cta {
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-paper);
+  background: var(--color-ink);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity var(--dur-short) var(--ease-out);
+}
+
+.fpn__cta:hover {
+  opacity: 0.85;
+}
+
+.fpn__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-xs);
+  margin-left: auto;
+}
+
+.fpn__bar {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: var(--color-ink);
+  border-radius: 1px;
+  transition: transform var(--dur-short) var(--ease-out);
+}
+
+.fpn__bar--open:first-child {
+  transform: rotate(45deg) translate(2px, 2px);
+}
+
+.fpn__bar--open:last-child {
+  transform: rotate(-45deg) translate(2px, -2px);
+}
+
+@media (max-width: 40rem) {
+  .fpn__hamburger {
+    display: flex;
+  }
+
+  .fpn__links {
+    display: none;
+    position: absolute;
+    top: calc(100% + var(--space-sm));
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: var(--space-md);
+    background: oklch(98% 0.005 80 / 0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--color-rule);
+    border-radius: var(--radius-lg);
+  }
+
+  .fpn__links--open {
+    display: flex;
+  }
+
+  .fpn__cta {
+    display: none;
+  }
+}

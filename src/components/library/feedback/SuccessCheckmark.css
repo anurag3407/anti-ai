@@ -1,0 +1,41 @@
+.sch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.sch__svg {
+  width: 3.25rem;
+  height: 3.25rem;
+}
+
+.sch__circle {
+  fill: none;
+  stroke: oklch(55% 0.15 145);
+  stroke-width: 2;
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  animation: sch-draw 0.6s var(--ease-out) forwards;
+}
+
+.sch__check {
+  fill: none;
+  stroke: oklch(55% 0.15 145);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 36;
+  stroke-dashoffset: 36;
+  animation: sch-draw 0.4s var(--ease-out) 0.5s forwards;
+}
+
+.sch__text {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: oklch(45% 0.12 145);
+}
+
+@keyframes sch-draw {
+  to { stroke-dashoffset: 0; }
+}

@@ -1,0 +1,81 @@
+.bts {
+  position: relative;
+  min-height: 16rem;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.bts__backdrop {
+  position: absolute;
+  inset: 0;
+  background: oklch(20% 0.02 80 / 0.4);
+}
+
+.bts__panel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-md);
+  background: var(--color-paper);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  box-shadow: var(--shadow-lg);
+}
+
+.bts__handle {
+  display: block;
+  width: 2.5rem;
+  height: 4px;
+  margin: 0 auto var(--space-md);
+  background: var(--color-rule);
+  border-radius: var(--radius-full);
+}
+
+.bts__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.bts__title {
+  margin: 0;
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.bts__close {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-neutral);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.bts__options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.bts__option {
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  background: oklch(50% 0.01 80 / 0.04);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+
+.bts__option:hover {
+  background: oklch(60% 0.1 80 / 0.08);
+}

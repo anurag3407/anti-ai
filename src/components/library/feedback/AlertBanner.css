@@ -1,0 +1,22 @@
+.alb {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: oklch(75% 0.12 80 / 0.1);
+  border: 1px solid oklch(75% 0.12 80 / 0.3);
+  border-radius: var(--radius-md);
+  max-width: 32rem;
+}
+
+.alb__icon {
+  color: oklch(55% 0.12 80);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.alb__text {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}

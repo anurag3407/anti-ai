@@ -1,0 +1,98 @@
+.dtp {
+  width: 18rem;
+  padding: var(--space-md);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-paper);
+}
+
+.dtp__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.dtp__month {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.dtp__nav {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-neutral);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--dur-short) var(--ease-out),
+    color var(--dur-short) var(--ease-out);
+}
+
+.dtp__nav:hover {
+  background: oklch(60% 0.1 80 / 0.08);
+  color: var(--color-ink);
+}
+
+.dtp__nav:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.dtp__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.dtp__day-label {
+  display: grid;
+  place-items: center;
+  font-size: var(--text-xs);
+  color: var(--color-neutral);
+  padding: var(--space-xs) 0;
+  font-weight: 500;
+}
+
+.dtp__cell {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  color: var(--color-ink);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+
+.dtp__cell:hover:not(.dtp__cell--empty) {
+  background: oklch(60% 0.1 80 / 0.1);
+}
+
+.dtp__cell--selected {
+  background: var(--color-accent);
+  color: var(--color-paper);
+  font-weight: 500;
+}
+
+.dtp__cell--selected:hover {
+  background: var(--color-accent);
+}
+
+.dtp__cell--empty {
+  cursor: default;
+}
+
+.dtp__cell:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}

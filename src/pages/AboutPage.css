@@ -1,0 +1,73 @@
+.about__header {
+  padding-block: var(--space-3xl) var(--space-xl);
+  border-bottom: var(--rule-weight) var(--rule-style) var(--color-rule);
+}
+
+.about__title {
+  font-size: var(--text-display);
+}
+
+.about__lede {
+  margin-top: var(--space-md);
+  font-size: var(--text-md);
+  color: var(--color-muted);
+  max-width: 55ch;
+  line-height: 1.6;
+}
+
+.about__lede em {
+  color: var(--color-ink);
+  font-style: italic;
+}
+
+.about__section {
+  padding-block: var(--space-xl);
+  border-bottom: var(--rule-weight) var(--rule-style) var(--color-rule);
+}
+
+.about__section h2 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-md);
+}
+
+.about__section p {
+  font-size: var(--text-md);
+  color: var(--color-muted);
+  line-height: 1.7;
+  max-width: 65ch;
+}
+
+.about__section p + p {
+  margin-top: var(--space-md);
+}
+
+.about__principles {
+  margin-top: var(--space-md);
+  padding-left: var(--space-lg);
+  list-style: disc;
+}
+
+.about__principles li {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  line-height: 1.8;
+}
+
+.about__principles li::marker {
+  color: var(--color-accent);
+}
+
+.about__cta {
+  padding-block: var(--space-2xl);
+}
+
+.about__cta-link {
+  font-size: var(--text-md);
+  font-weight: 500;
+  color: var(--color-accent);
+  transition: opacity var(--dur-short) var(--ease-out);
+}
+
+.about__cta-link:hover {
+  opacity: 0.7;
+}

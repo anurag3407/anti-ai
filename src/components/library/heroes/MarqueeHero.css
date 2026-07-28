@@ -1,0 +1,78 @@
+.mqh {
+  display: flex;
+  flex-direction: column;
+  min-height: 70vh;
+  justify-content: center;
+  padding: var(--space-3xl) var(--space-lg);
+  overflow: hidden;
+}
+
+.mqh__content {
+  max-width: 50rem;
+}
+
+.mqh__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+
+.mqh__sub {
+  margin-top: var(--space-lg);
+  font-size: var(--text-md);
+  color: var(--color-muted);
+  max-width: 40ch;
+}
+
+.mqh__cta {
+  display: inline-block;
+  margin-top: var(--space-xl);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-paper);
+  background: var(--color-ink);
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: opacity var(--dur-short) var(--ease-out);
+}
+
+.mqh__cta:hover {
+  opacity: 0.85;
+}
+
+.mqh__marquee {
+  margin-top: var(--space-3xl);
+  border-top: 1px solid var(--color-rule);
+  border-bottom: 1px solid var(--color-rule);
+  padding-block: var(--space-md);
+  overflow: hidden;
+}
+
+.mqh__track {
+  display: flex;
+  width: max-content;
+  animation: mqh-scroll 25s linear infinite;
+}
+
+.mqh__track span {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-neutral);
+  white-space: nowrap;
+}
+
+@keyframes mqh-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mqh__track {
+    animation: none;
+  }
+}

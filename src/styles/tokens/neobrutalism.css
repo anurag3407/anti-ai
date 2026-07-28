@@ -1,0 +1,64 @@
+/* Design System: Neobrutalism */
+/* Raw, honest, anti-polish. Hard borders, offset shadows. */
+
+:root {
+  /* Color — warm neutral anchor, hue 90 */
+  --color-paper: oklch(97% 0.01 90);
+  --color-paper-2: oklch(93% 0.012 90);
+  --color-paper-3: oklch(89% 0.01 90);
+  --color-rule: oklch(15% 0.01 90);
+  --color-neutral: oklch(45% 0.008 90);
+  --color-muted: oklch(35% 0.008 90);
+  --color-ink: oklch(12% 0.01 90);
+  --color-accent: oklch(72% 0.22 145);
+  --color-accent-soft: oklch(72% 0.10 145);
+  --color-focus: oklch(60% 0.20 145);
+
+  /* Typography */
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Type scale */
+  --text-xs: 0.64rem;
+  --text-sm: 0.8rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.5625rem;
+  --text-xl: 1.9531rem;
+  --text-2xl: 2.4414rem;
+  --text-3xl: 3.0518rem;
+  --text-4xl: 3.8147rem;
+  --text-display: clamp(2.75rem, 5.5vw + 1rem, 5.5rem);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+
+  /* Borders — thick, visible */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --rule-weight: 3px;
+  --rule-style: solid;
+
+  /* Shadows — hard offset, always visible */
+  --shadow-sm: 3px 3px 0 var(--color-ink);
+  --shadow-md: 6px 6px 0 var(--color-ink);
+  --shadow-lg: 9px 9px 0 var(--color-ink);
+
+  /* Motion */
+  --dur-short: 80ms;
+  --dur-medium: 150ms;
+  --dur-long: 250ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}

@@ -1,0 +1,46 @@
+.ttp {
+  position: relative;
+  display: inline-block;
+}
+
+.ttp__trigger {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-accent);
+  cursor: help;
+  border-bottom: 1px dashed var(--color-accent);
+}
+
+.ttp__bubble {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) scale(0.95);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  color: oklch(92% 0.005 80);
+  background: oklch(22% 0.02 80);
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-short) var(--ease-out),
+    transform var(--dur-short) var(--ease-out);
+}
+
+.ttp__bubble::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: oklch(22% 0.02 80);
+}
+
+.ttp__trigger:hover + .ttp__bubble,
+.ttp__trigger:focus-visible + .ttp__bubble {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}

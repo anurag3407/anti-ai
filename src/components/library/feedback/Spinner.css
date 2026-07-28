@@ -1,0 +1,24 @@
+.spn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.spn__ring {
+  width: 2rem;
+  height: 2rem;
+  border: 3px solid var(--color-rule);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spn-rotate 0.7s linear infinite;
+}
+
+.spn__text {
+  font-size: var(--text-xs);
+  color: var(--color-neutral);
+}
+
+@keyframes spn-rotate {
+  to { transform: rotate(360deg); }
+}

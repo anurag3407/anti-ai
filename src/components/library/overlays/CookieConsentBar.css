@@ -1,0 +1,56 @@
+.ccb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-paper);
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  max-width: 36rem;
+}
+
+.ccb__text {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-neutral);
+  line-height: 1.4;
+}
+
+.ccb__actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}
+
+.ccb__btn {
+  padding: var(--space-xs) var(--space-md);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: opacity var(--dur-short) var(--ease-out);
+}
+
+.ccb__btn--ghost {
+  background: none;
+  border: 1px solid var(--color-rule);
+  color: var(--color-neutral);
+}
+
+.ccb__btn--ghost:hover {
+  border-color: var(--color-neutral);
+  color: var(--color-ink);
+}
+
+.ccb__btn--solid {
+  background: var(--color-ink);
+  border: none;
+  color: var(--color-paper);
+}
+
+.ccb__btn--solid:hover {
+  opacity: 0.85;
+}

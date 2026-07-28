@@ -1,0 +1,63 @@
+.glc__wrapper {
+  padding: var(--space-2xl);
+  background: linear-gradient(135deg, oklch(35% 0.08 260), oklch(25% 0.06 300));
+  border-radius: var(--radius-lg);
+}
+
+.glc {
+  padding: var(--space-xl);
+  background: oklch(98% 0.005 80 / 0.1);
+  backdrop-filter: blur(16px);
+  border: 1px solid oklch(98% 0.005 80 / 0.15);
+  border-radius: var(--radius-lg);
+  color: oklch(95% 0.01 80);
+}
+
+.glc__title {
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.glc__desc {
+  font-size: var(--text-sm);
+  color: oklch(80% 0.01 80);
+  line-height: 1.5;
+  margin-top: var(--space-sm);
+}
+
+.glc__price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-xs);
+  margin-top: var(--space-lg);
+}
+
+.glc__amount {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+}
+
+.glc__period {
+  font-size: var(--text-sm);
+  color: oklch(70% 0.01 80);
+}
+
+.glc__cta {
+  width: 100%;
+  margin-top: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: oklch(20% 0.02 260);
+  background: oklch(95% 0.01 80);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: opacity var(--dur-short) var(--ease-out);
+}
+
+.glc__cta:hover {
+  opacity: 0.9;
+}
